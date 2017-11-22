@@ -11,4 +11,4 @@ Cada equipo deberá exponer una API REST para realizar distintas operaciones. La
 El objetivo del portal web es consumir las APIs creadas por los equipos y presentar los datos siguiendo un estilo definido. Los equipos dedicados a la visualización de datos y el equipo de arquitectura/integración se encargarán de mantener el portal. **Se deben acordar las herramientas a utilizar para desarrollar este módulo**. Otra responsabilidad de los equipos que crean las APIs será definir plantillas HTML que puedan ser incluidas en el portal.
 
 ## Diagrama
-![Enlace al diagrama](https://drive.google.com/open?id=1xuGd75eMuzobXUYjB8PIAKtxn5wrmfqS)
+[Enlace al diagrama](https://drive.google.com/open?id=1xuGd75eMuzobXUYjB8PIAKtxn5wrmfqS)
