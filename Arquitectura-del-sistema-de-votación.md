@@ -10,7 +10,7 @@ La arquitectura orientada a microservicios desde una vista arquitectural es una 
 * Los modulos comunican entre ellos a traves de una API .
 * Cada modulo se puede despleguar independamente .
 
-Por las razones detallados en el apartado anterior hemos adoptado la arquitectura de microserviecs, debido al numero elevado de alumnos , la diversidad de las funcionalidades y por otro lado que el sistema sea facil de mantener .
+Por las razones detallados en el apartado anterior hemos adoptado la arquitectura de microservices, debido al numero elevado de alumnos , la diversidad de las funcionalidades y por otro lado que el sistema sea facil de mantener .
 
 ## Base de datos
 Existirá un contenedor con un SGBD (Sistema Gestor de Base de Datos). Para los subsistemas que lo requieran se creará una base de datos. Los equipos deberán definir los modelos de datos necesarios para el funcionamiento de sus subsistemas.
