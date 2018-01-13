@@ -11,3 +11,5 @@
 [Repositorio de herramientas de integración](https://github.com/EGC-G2-Trabajo-1718/integracion/)
 
 [Repositorio del portal web del sistema de votaciones](https://github.com/EGC-G2-Trabajo-1718/portal-votaciones/)
+## Secciones del documento
+Para acceder a las distintas secciones del documento haga clic en los enlaces que aparecen en la sección de la derecha.
