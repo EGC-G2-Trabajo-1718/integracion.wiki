@@ -1,0 +1,13 @@
+# Equipo de integración general
+## Grupo 2
+## ID de Opera: 1
+## Miembros del grupo
+* ALAOUI MHAMMEDI, MOHAMMED: <>
+* DELGADO CHAVES, GONZALO: <>
+* GARCÍA CALERO, ROBERTO: <>
+* RIVAS JIMÉNEZ, JESÚS: <>
+* SÁNCHEZ PARRA, JAVIER: <>
+## Enlaces de interés
+[Repositorio de herramientas de integración](https://github.com/EGC-G2-Trabajo-1718/integracion/)
+
+[Repositorio del portal web del sistema de votaciones](https://github.com/EGC-G2-Trabajo-1718/portal-votaciones/)
