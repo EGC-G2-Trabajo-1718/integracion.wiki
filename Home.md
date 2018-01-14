@@ -2,11 +2,11 @@
 ## Grupo 2
 ## ID de Opera: 1
 ## Miembros del grupo
-* ALAOUI MHAMMEDI, MOHAMMED: <>
-* DELGADO CHAVES, GONZALO: <>
-* GARCÍA CALERO, ROBERTO: <>
-* RIVAS JIMÉNEZ, JESÚS: <>
-* SÁNCHEZ PARRA, JAVIER: <>
+* ALAOUI MHAMMEDI, MOHAMMED: 1
+* DELGADO CHAVES, GONZALO: 1
+* GARCÍA CALERO, ROBERTO: 5
+* RIVAS JIMÉNEZ, JESÚS: 5
+* SÁNCHEZ PARRA, JAVIER: 5
 ## Enlaces de interés
 [Repositorio de herramientas de integración](https://github.com/EGC-G2-Trabajo-1718/integracion/)
 
